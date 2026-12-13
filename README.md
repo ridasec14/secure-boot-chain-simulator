@@ -1,8 +1,6 @@
-# Secure Boot Chain Simulator v5.0 - Native Edition
+Secure Boot Chain Simulator v5.0  Native Edition
 
-Upgrade of the v4.0 single-file Tkinter simulator. Team: Rida Sughra (CSEC231102088), Merha Murtaza (CSEC231102086).
-
-## The assembly backend (COAL project)
+Upgrade of the v4.0 single-file Tkinter simulator. Developed by:Rida Sughra 
 
 The verification backend is written in **x86-64 assembly** (about 2,700 lines, GNU `as`, Intel syntax) in `native/asm/`:
 
