@@ -1,4 +1,4 @@
-# 9. COAL Analysis
+# 9. Security analysis.md
 
 This chapter explains the machine-level design of the assembly code in `native/asm/`: which registers carry
 what, how memory is laid out, which instructions are used and why, how the stack is used, and which CPU
